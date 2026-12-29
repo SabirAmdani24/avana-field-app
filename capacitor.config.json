@@ -1,0 +1,12 @@
+{
+  "appId": "in.co.avanafoods.fieldapp",
+  "appName": "Avana Field App",
+  "webDir": "www",
+  "server": {
+    "url": "https://test.avanafoods.co.in/field-app",
+    "cleartext": false
+  },
+  "android": {
+    "backgroundColor": "#0F3D26"
+  }
+}

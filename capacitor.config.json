@@ -3,7 +3,7 @@
   "appName": "Avana Field App",
   "webDir": "www",
   "server": {
-    "url": "https://test.avanafoods.co.in/field-app",
+    "url": "https://team.avanafoods.co.in/field-app",
     "cleartext": false
   },
   "android": {
